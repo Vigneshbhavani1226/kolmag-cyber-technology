@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" fill="none" class="kolmag-brand-svg-dark">
+  <g class="logo-mark" transform="translate(10, 8)">
+    <defs>
+      <linearGradient id="shieldGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#00D2FF" />
+        <stop offset="50%" stop-color="#2E7F95" />
+        <stop offset="100%" stop-color="#24566D" />
+      </linearGradient>
+    </defs>
+    <path d="M32 4 L58 16 L58 46 L32 60 L6 46 L6 16 Z" stroke="url(#shieldGradDark)" stroke-width="3" fill="none" stroke-linejoin="round" />
+    <path d="M32 10 L52 20 L52 42 L32 54 L12 42 L12 20 Z" stroke="#00D2FF" stroke-opacity="0.3" stroke-width="1.5" fill="#00D2FF" fill-opacity="0.05" stroke-linejoin="round" />
+    <path d="M22 22 L22 44" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M42 22 L24 33 L42 44" stroke="#00D2FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="22" cy="22" r="2.5" fill="#00D2FF" />
+    <circle cx="22" cy="44" r="2.5" fill="#00D2FF" />
+    <circle cx="42" cy="22" r="2.5" fill="#FFFFFF" />
+    <circle cx="42" cy="44" r="2.5" fill="#FFFFFF" />
+    <circle cx="24" cy="33" r="2" fill="#00D2FF" />
+  </g>
+  <g class="logo-text" transform="translate(85, 46)">
+    <text x="0" y="0" font-family="'Plus Jakarta Sans', Inter, sans-serif" font-size="30" font-weight="800" letter-spacing="0.08em" fill="#FFFFFF">KOLMAG</text>
+    <text x="2" y="16" font-family="'Plus Jakarta Sans', Inter, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.28em" fill="#8EA8B6">CYBER TECHNOLOGIES</text>
+  </g>
+</svg>
