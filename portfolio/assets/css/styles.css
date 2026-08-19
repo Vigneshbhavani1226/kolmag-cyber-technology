@@ -1,0 +1,637 @@
+/* ==========================================================================
+   KOLMAG CYBER TECHNOLOGIES — CORPORATE COMPANY PORTFOLIO
+   2026 Executive Brochure & Client Presentation Design System (Light Theme)
+   ========================================================================== */
+
+:root {
+  /* Brand Color System — Clean Executive Light Theme */
+  --bg: #F4F7F9;
+  --bg-document: #F8FAFC;
+  --bg-card: #FFFFFF;
+  --bg-card-alt: #F1F5F9;
+  --bg-card-hover: #E2E8F0;
+  
+  /* Enterprise Navy & Teal Accents */
+  --brand: #173C4F;
+  --brand-dark: #0F2E3D;
+  --brand-2: #24566D;
+  --cyan: #0284C7;
+  --blue: #0284C7;
+  --emerald: #0D9488;
+  --cyan-soft: #E0F2FE;
+  --emerald-soft: #CCFBF1;
+  
+  /* Typography Colors */
+  --text: #0F2E3D;
+  --text-2: #1E293B;
+  --text-muted: #475569;
+  --text-dim: #64748B;
+  --border: #E2E8F0;
+  --border-2: #CBD5E1;
+  --border-brand: rgba(23, 60, 79, 0.2);
+
+  /* Geometry & Elevation Shadows */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --shadow-card: 0 10px 30px rgba(15, 46, 61, 0.08);
+  --shadow-glow: 0 4px 20px rgba(2, 132, 199, 0.18);
+  
+  /* Typography Scale */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --fs-cover-title: clamp(38px, 5.5vw, 64px);
+  --fs-h1: clamp(28px, 3.8vw, 46px);
+  --fs-h2: clamp(22px, 2.8vw, 32px);
+  --fs-h3: 18px;
+  --fs-body: 15.5px;
+  --fs-small: 13.5px;
+  
+  --lh-tight: 1.1;
+  --lh-snug: 1.3;
+  --lh-body: 1.65;
+  
+  --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==========================================================================
+   Base Reset
+   ========================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: var(--bg);
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text);
+  background-color: var(--bg);
+  line-height: var(--lh-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+/* ==========================================================================
+   Brochure Document Container
+   ========================================================================== */
+.portfolio-document {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Top PDF Floating Bar */
+.top-action-bar {
+  position: sticky;
+  top: 16px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-2);
+  padding: 8px 16px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: var(--shadow-card);
+  width: 100%;
+}
+
+.top-action-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.top-action-brand img {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-name-title {
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--brand-dark);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.top-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-grow: 1;
+}
+
+.top-nav-links a {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  padding: 4px 7px;
+  border-radius: 6px;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.top-nav-links a:hover {
+  color: var(--brand);
+  background: var(--bg-card-alt);
+}
+
+.top-action-btns {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.top-action-btns .btn-sm {
+  padding: 6px 11px;
+  font-size: 11.5px;
+}
+
+/* Individual Portfolio Page Frame (White Corporate Card) */
+.portfolio-page {
+  background: #FFFFFF;
+  border: 1px solid var(--border-2);
+  border-radius: var(--radius-xl);
+  padding: 56px 48px;
+  position: relative;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  min-height: 820px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  page-break-after: always;
+  break-after: page;
+}
+
+.portfolio-page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--brand-dark) 0%, var(--cyan) 50%, var(--emerald) 100%);
+}
+
+/* Page Header Bar inside Each Page */
+.page-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.page-index-badge {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--brand);
+  background: var(--cyan-soft);
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  padding: 5px 14px;
+  border-radius: 999px;
+  letter-spacing: 0.08em;
+}
+
+.page-brand-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-dim);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* Page Footer Bar inside Each Page */
+.page-footer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.page-footer-bar span.page-num {
+  font-family: var(--font-mono);
+  color: var(--brand);
+  font-weight: 800;
+}
+
+/* ==========================================================================
+   Typography & Light Mode Styling
+   ========================================================================== */
+.eyebrow-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 12px;
+}
+
+.eyebrow-tag::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--emerald);
+}
+
+.h1 {
+  font-size: var(--fs-h1);
+  font-weight: 800;
+  line-height: var(--lh-tight);
+  letter-spacing: -0.02em;
+  color: var(--brand-dark);
+}
+
+.h2 {
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  line-height: var(--lh-snug);
+  color: var(--brand-dark);
+}
+
+.h3 {
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  color: var(--brand-dark);
+}
+
+.lead-text {
+  font-size: 16.5px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.cyan-text {
+  color: var(--cyan);
+}
+
+.emerald-text {
+  color: var(--emerald);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: var(--radius-sm);
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: var(--transition);
+  user-select: none;
+  white-space: nowrap;
+}
+
+.btn-cyan {
+  background-color: var(--brand);
+  color: #FFFFFF;
+  border: none;
+  box-shadow: 0 4px 14px rgba(23, 60, 79, 0.25);
+}
+
+.btn-cyan:hover {
+  background-color: var(--brand-2);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(23, 60, 79, 0.35);
+}
+
+.btn-outline {
+  background: #FFFFFF;
+  color: var(--brand-dark);
+  border: 1px solid var(--border-2);
+}
+
+.btn-outline:hover {
+  background: var(--bg-card-alt);
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 13px;
+}
+
+/* ==========================================================================
+   Page Specific Layouts & Light Cards
+   ========================================================================== */
+
+/* Page 01 — Cover Page */
+.cover-page {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F1F7FA 100%);
+  border: 1px solid var(--border-2);
+  min-height: 860px;
+}
+
+.cover-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+  align-items: center;
+  margin: auto 0;
+}
+
+.cover-title {
+  font-size: var(--fs-cover-title);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
+  color: var(--brand-dark);
+}
+
+.cover-tagline {
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 700;
+  color: var(--cyan);
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.cover-subtitle {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--emerald);
+  margin-bottom: 36px;
+}
+
+#coverNetworkCanvas {
+  width: 100%;
+  height: 380px;
+  display: block;
+}
+
+/* Cards Grid Layouts */
+.cards-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.cards-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.cards-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Light Cards */
+.info-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
+  transition: var(--transition);
+  box-shadow: 0 2px 8px rgba(15, 46, 61, 0.04);
+}
+
+.info-card:hover {
+  border-color: var(--cyan);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+}
+
+.info-card-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  background: var(--cyan-soft);
+  color: var(--brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+/* Process Flow Bar */
+.process-flow-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border);
+  padding: 18px 28px;
+  border-radius: var(--radius-md);
+  margin-top: 32px;
+}
+
+.flow-step-node {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--brand-dark);
+}
+
+.flow-arrow {
+  color: var(--cyan);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* Tech Category Boxes */
+.tech-category-box {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(15, 46, 61, 0.04);
+}
+
+.tech-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.tech-chip {
+  font-size: 12.5px;
+  font-weight: 700;
+  background: var(--bg-card-alt);
+  color: var(--text-2);
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+/* Case Study Showcase Cards */
+.case-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(15, 46, 61, 0.04);
+}
+
+.case-card:hover {
+  border-color: var(--brand);
+  box-shadow: var(--shadow-card);
+}
+
+.case-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--emerald);
+  background: var(--emerald-soft);
+  border: 1px solid rgba(13, 148, 136, 0.25);
+  padding: 4px 10px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 14px;
+}
+
+/* Contact Placeholder Block */
+.contact-placeholder-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-2);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  margin-top: 28px;
+}
+
+.contact-item-box {
+  font-size: 13.5px;
+}
+
+.contact-item-box label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 4px;
+}
+
+.contact-item-box span {
+  font-weight: 700;
+  color: var(--brand);
+}
+
+/* ==========================================================================
+   Print & PDF Export Styling (@media print)
+   ========================================================================== */
+@media print {
+  body {
+    background-color: #FFFFFF !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  
+  .top-action-bar {
+    display: none !important;
+  }
+  
+  .portfolio-document {
+    padding: 0 !important;
+    gap: 0 !important;
+    max-width: 100% !important;
+  }
+  
+  .portfolio-page {
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    min-height: 100vh !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    padding: 40px !important;
+  }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1280px) {
+  .top-action-bar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 10px 16px;
+  }
+  .top-nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1px solid var(--border);
+  }
+}
+
+@media (max-width: 1024px) {
+  .cover-grid, .cards-grid-2, .cards-grid-3, .cards-grid-4, .contact-placeholder-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .portfolio-page {
+    padding: 36px 24px;
+    min-height: auto;
+  }
+  
+  .process-flow-bar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
