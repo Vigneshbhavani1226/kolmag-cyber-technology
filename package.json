@@ -1,0 +1,17 @@
+{
+  "name": "kolmag-cyber-portfolio",
+  "version": "1.0.0",
+  "description": "KOLMAG Cyber Technologies Corporate Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "cybersecurity",
+    "kolmag"
+  ],
+  "author": "",
+  "license": "ISC"
+}
